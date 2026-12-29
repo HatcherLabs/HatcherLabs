@@ -2,6 +2,8 @@
 
 We build [Hatcher](https://hatcher.host) and open-source tools for switching coding agents, recovering interrupted work and checking what actually ran.
 
+[**Try the three interactive demos →**](https://hatcher.host/opensource) · [Browse all ten agent skills](https://github.com/HatcherLabs/agent-skills/tree/main/skills)
+
 ### Start with a task
 
 | What you want to do | Project | Latest release |
@@ -15,6 +17,13 @@ We build [Hatcher](https://hatcher.host) and open-source tools for switching cod
 [Download the offline Relay app](https://github.com/HatcherLabs/hatcher-relay/releases/latest/download/Hatcher-Relay.html), open it in a browser and choose **Load example**. Pick a destination and switch to **Smart handoff**. Each excerpt points back to its source message.
 
 ![A sample conversation selected and summarized in Hatcher Relay](media/relay.gif)
+
+<details>
+<summary>Watch Agent Skills distinguish two runs on the same commit</summary>
+
+![A saved receipt identifies which run failed](https://raw.githubusercontent.com/HatcherLabs/agent-skills/main/docs/recovery.gif)
+
+</details>
 
 ### Contribute
 
