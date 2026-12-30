@@ -1,6 +1,6 @@
 # Contributions to other projects
 
-[View live PR status on GitHub](https://github.com/pulls?q=is%3Apr+author%3AHatcherLabs+-org%3AHatcherLabs) · [OSS Scout](https://github.com/HatcherLabs/oss-scout)
+[View live PR status on GitHub](https://github.com/pulls?q=is%3Apr+author%3AHatcherLabs+-org%3AHatcherLabs)
 
 These are submitted patches. Each project decides whether to merge. Follow a link to review the code, tests and discussion.
 

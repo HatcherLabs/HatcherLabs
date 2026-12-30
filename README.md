@@ -12,7 +12,6 @@ We build [Hatcher](https://hatcher.host) and open-source tools for switching cod
 | --- | --- | --- |
 | Move a conversation from Claude Code to Codex, Cursor, Gemini CLI or OpenCode | [**Hatcher Relay**](https://github.com/HatcherLabs/hatcher-relay) | [![Relay release](https://img.shields.io/github/v/release/HatcherLabs/hatcher-relay?label=release&color=18796e)](https://github.com/HatcherLabs/hatcher-relay/releases/latest) |
 | Save a checkpoint, recover a workflow or explain a red commit | [**Agent Skills**](https://github.com/HatcherLabs/agent-skills) | [![Skills release](https://img.shields.io/github/v/release/HatcherLabs/agent-skills?label=release&color=18796e)](https://github.com/HatcherLabs/agent-skills/releases/latest) |
-| Find a public bug, review the project rules and track PR feedback | [**OSS Scout**](https://github.com/HatcherLabs/oss-scout) | [Latest release](https://github.com/HatcherLabs/oss-scout/releases/latest) |
 | Test public GitHub branches on a Linux worker and report the result on each tested commit | [**Hatcher CI**](https://github.com/HatcherLabs/hatcher-ci) | [![CI release](https://img.shields.io/github/v/release/HatcherLabs/hatcher-ci?label=release&color=18796e)](https://github.com/HatcherLabs/hatcher-ci/releases/latest) |
 
 ### Try a handoff without an account
@@ -30,6 +29,6 @@ We build [Hatcher](https://hatcher.host) and open-source tools for switching cod
 
 ### Contribute
 
-All four projects use the MIT license. Bug reports with a tiny synthetic example are especially useful. Keep real conversations, credentials and private logs out of public issues.
+All three projects use the MIT license. Bug reports with a tiny synthetic example are especially useful. Keep real conversations, credentials and private logs out of public issues.
 
-[Relay issues](https://github.com/HatcherLabs/hatcher-relay/issues) · [Skills issues](https://github.com/HatcherLabs/agent-skills/issues) · [Scout issues](https://github.com/HatcherLabs/oss-scout/issues) · [CI issues](https://github.com/HatcherLabs/hatcher-ci/issues) · [Hatcher](https://hatcher.host)
+[Relay issues](https://github.com/HatcherLabs/hatcher-relay/issues) · [Skills issues](https://github.com/HatcherLabs/agent-skills/issues) · [CI issues](https://github.com/HatcherLabs/hatcher-ci/issues) · [Hatcher](https://hatcher.host)
