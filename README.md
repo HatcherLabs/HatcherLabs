@@ -1,6 +1,6 @@
 ![Hatcher Labs. Open source tools for coding agents.](media/hatcher.svg)
 
-We build [Hatcher](https://hatcher.host) and four open-source tools for developers who work with coding agents. Start with a sample, then try it on your own machine.
+We build [Hatcher](https://hatcher.host) and five open-source tools for developers working with AI agents. Start with a sample, then try it on your own machine.
 
 [**Try the interactive demos →**](https://hatcher.host/opensource) · [Browse all fifteen agent skills](https://github.com/HatcherLabs/agent-skills/tree/main/skills)
 
@@ -10,10 +10,17 @@ We build [Hatcher](https://hatcher.host) and four open-source tools for develope
 
 | What you want to do | Project | Get started |
 | --- | --- | --- |
+| See when a retry repeats an action across 1,000 simulated agents | [**Hatcher Chaos**](https://github.com/HatcherLabs/hatcher-chaos) | [Run the simulation](https://hatcher.host/opensource/chaos) |
 | Move a conversation from Claude Code to Codex, Cursor, Gemini CLI or OpenCode | [**Hatcher Relay**](https://github.com/HatcherLabs/hatcher-relay) | [![Relay release](https://img.shields.io/github/v/release/HatcherLabs/hatcher-relay?label=release&color=18796e)](https://github.com/HatcherLabs/hatcher-relay/releases/latest) |
 | Save a checkpoint, recover a workflow or explain a red commit | [**Agent Skills**](https://github.com/HatcherLabs/agent-skills) | [![Skills release](https://img.shields.io/github/v/release/HatcherLabs/agent-skills?label=release&color=18796e)](https://github.com/HatcherLabs/agent-skills/releases/latest) |
 | Test public GitHub branches on a Linux worker and report the result on each tested commit | [**Hatcher CI**](https://github.com/HatcherLabs/hatcher-ci) | [![CI release](https://img.shields.io/github/v/release/HatcherLabs/hatcher-ci?label=release&color=18796e)](https://github.com/HatcherLabs/hatcher-ci/releases/latest) |
 | Give a local assistant memory and review its proposed actions | [**HatchAI**](https://github.com/HatcherLabs/HatchAI) | [Run an offline demo](https://github.com/HatcherLabs/HatchAI#try-it-in-under-a-minute) |
+
+### What if the email went out but the reply got lost?
+
+Try [Hatcher Chaos](https://hatcher.host/opensource/chaos). Select **Tool timeout**, click **Inject fault**, then **Compare**. Watch the duplicate count as you replay the same incident with idempotency enabled. The Blood engine runs locally via WebAssembly. All calls are simulated.
+
+[![Hatcher Chaos replays a tool timeout with and without duplicate protection](https://raw.githubusercontent.com/HatcherLabs/hatcher-chaos/main/docs/chaos.gif)](https://hatcher.host/opensource/chaos)
 
 ### Try a handoff without an account
 
@@ -36,6 +43,7 @@ Check the issue discussion before starting. Include a small synthetic example an
 
 | Project | Contribution guide | License |
 | --- | --- | --- |
+| Hatcher Chaos | [Simulated faults, Blood engine and browser demo](https://github.com/HatcherLabs/hatcher-chaos/blob/main/CONTRIBUTING.md) | MIT |
 | Hatcher Relay | [Handoffs and session filters](https://github.com/HatcherLabs/hatcher-relay/blob/main/CONTRIBUTING.md) | MIT |
 | Agent Skills | [Skills and offline test fixtures](https://github.com/HatcherLabs/agent-skills/blob/main/CONTRIBUTING.md) | MIT |
 | Hatcher CI | [Linux worker and dashboard](https://github.com/HatcherLabs/hatcher-ci/blob/main/CONTRIBUTING.md) | MIT |
